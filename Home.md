@@ -8,9 +8,10 @@ La Bugatti Veyron est une hypercar conçue par le constructeur français Bugatti
 Creation du projet 
 -----------
 
+![DLEDMV-2-K19-Bugatti-EB112-006.webp](https://i.postimg.cc/59FVQhVP/DLEDMV-2-K19-Bugatti-EB112-006.webp "icon")
+
 Le projet demarre en 1198 lorsque [Ferdinand Piech](https://fr.wikipedia.org/wiki/Ferdinand_Pi%C3%ABch) PDG du groupe Volkwagen decide de Racheter Bugatti afin d'en faire la branche *luxe* du groupe VAG. Des Projet comme [l'EB118](https://fr.wikipedia.org/wiki/Bugatti_EB118) ou encore [l'EB218](https://fr.wikipedia.org/wiki/Bugatti_EB218) sont prententées.
 Cepandant, apres l'accord avec BMW vis a vis du rachat du groupe Rolls-royce Bentley, le project de faire une berline de luxe est confiée a Bentley et Bugatti prend une tout autre direction, quand il sera decidé que Bugatti produirat des hypercar.
-![DLEDMV-2-K19-Bugatti-EB112-006.webp](https://i.postimg.cc/59FVQhVP/DLEDMV-2-K19-Bugatti-EB112-006.webp "icon")
 La presentation de [EB18/3 Chiron](https://fr.wikipedia.org/wiki/Bugatti_EB18/3_Chiron) et de [Bugatti EB 18/4 Veyron](https://fr.wikipedia.org/wiki/Bugatti_EB_18/4_Veyron) presente le type de voiture vers lesquelle la marque se dirige et dessine les esquisse du premier modele sous l'ere Volkwagen 
 
 
@@ -42,8 +43,23 @@ Les SPECS
 
 | Version | Vitesse de pointe | Moteur | Puissance | Poids |
 |---    |:-:    |:-:    |:-:    |--:    |
-| 16.4 | 407 KM/H | 8l W16 Quadriturbo | 1001 ch | 1888 kg |
-| Grand Sport Vitesse | 410 KM/H | 8l W16 Quadriturbo | 1200 ch  | 1990 kg |
-| Super Sport | 431 KM/H | 8l W16 Quadriturbo | 1200 ch | 1838 kg |
+| 16.4 | 407 KM/H | 8L W16 Quadriturbo | 1001 ch | 1888 kg |
+| Grand Sport Vitesse | 410 KM/H | 8L W16 Quadriturbo | 1200 ch  | 1990 kg |
+| Super Sport | 431 KM/H | 8L W16 Quadriturbo | 1200 ch | 1838 kg |
 
 
+
+
+
+Sources 
+-----------
+
+https://www.bugatti.com/fr/the-bugatti-heritage/modern-classics/veyron/
+
+https://www.bugatti.com/fr/the-bugatti-heritage/modern-classics/veyron/veyron-164/
+
+https://www.bugatti.com/fr/the-bugatti-heritage/modern-classics/veyron/veyron-164/
+
+https://www.bugatti.com/fr/the-bugatti-heritage/modern-classics/veyron/veyron-164-super-sport/
+
+https://zeperfs.com/perfs.php?Action=Fiche&Marque=Bugatti&Modele=Veyron
